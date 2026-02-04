@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="departures_count">
+        <item quantity="one">%d odhod danes</item>
+        <item quantity="two">%d odhoda danes</item>
+        <item quantity="few">%d odhodi danes</item>
+        <item quantity="other">%d odhodov danes</item>
+    </plurals>
+</resources>

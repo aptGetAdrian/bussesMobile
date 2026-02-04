@@ -1,0 +1,162 @@
+<resources>
+    <string name="app_name">BusiMobile</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Domov</string>
+    <string name="nav_map">Zemljevid</string>
+    <string name="nav_stops">Postaje</string>
+    <string name="nav_favorites">Priljubljene</string>
+    <string name="nav_settings">Nastavitve</string>
+
+    <!-- Home Fragment -->
+    <string name="home_welcome">Dobrodošli v BusiMobile</string>
+    <string name="home_subtitle">Vaš spremljevalec za mestni prevoz v Mariboru</string>
+    <string name="home_description">Spremljajte avtobuse v realnem času, poiščite najbližje postaje in načrtujte svoje potovanje z lahkoto.</string>
+    <string name="home_feature_map">Interaktiven zemljevid</string>
+    <string name="home_feature_map_desc">Preglejte vse avtobusne postaje v Mariboru</string>
+    <string name="home_feature_schedule">Vozni redi</string>
+    <string name="home_feature_schedule_desc">Preverite prihode avtobusov v realnem času</string>
+    <string name="home_feature_delays">Obvestila o zamudah</string>
+    <string name="home_feature_delays_desc">Poročajte in prejemajte obvestila o zamudah</string>
+    <string name="home_feature_favorites">Priljubljene postaje</string>
+    <string name="home_feature_favorites_desc">Shranite svoje najpogostejše postaje</string>
+    <string name="home_explore_map">Razišči zemljevid</string>
+    <string name="home_view_stops">Poglej postaje</string>
+    <string name="recent_delays_title">Nedavne zamude</string>
+    <string name="no_recent_delays">Ni nedavnih zamud</string>
+    <string name="unknown_stop">Neznana postaja</string>
+    <string name="anonymous">Anonimno</string>
+    <string name="line_delays_title">Zamude na liniji</string>
+    <string name="no_line_delays">Ni zamud na tej liniji</string>
+    <string name="average_delay_format">Povprečna zamuda: +%d min</string>
+
+    <!-- Map Fragment -->
+    <string name="map_placeholder">Zemljevid bo prikazan tukaj</string>
+    <string name="my_location">Moja lokacija</string>
+    <string name="view_stations">Postaje</string>
+    <string name="view_lines">Linije</string>
+    <string name="select_line_to_view">Izberi linijo za prikaz</string>
+    <string name="loading_route">Nalaganje poti…</string>
+    <string name="no_route_data">Ni podatkov o poti</string>
+    <string name="location_permission_denied">Dovoljenje za lokacijo je bilo zavrnjeno</string>
+    <string name="location_not_available">Lokacija ni na voljo</string>
+    <string name="searching_nearby_stations">Iskanje bližnjih postaj…</string>
+    <string name="enable_location_first">Najprej omogočite lokacijo</string>
+    <string name="nearby_stations_title">Bližnje postaje</string>
+    <string name="nearby_stations_message">Ali želite prikazati samo postaje v vaši bližini?</string>
+    <string name="show_all_stations">Prikaži vse</string>
+    <string name="no_nearby_stations">V vaši bližini ni postaj</string>
+
+    <!-- Stops List Fragment -->
+    <string name="search_stops">Išči postaje</string>
+    <string name="stops_empty">Ni najdenih postaj</string>
+
+    <!-- Stop Detail Fragment -->
+    <string name="bus_lines">Avtobusne linije</string>
+    <string name="schedule">Vozni red</string>
+    <string name="report_delay">Prijavi zamudo</string>
+    <string name="add_to_favorites">Dodaj med priljubljene</string>
+    <string name="remove_from_favorites">Odstrani iz priljubljenih</string>
+    <string name="next_arrivals">Naslednji prihodi</string>
+
+    <!-- Add/Edit Delay Fragment -->
+    <string name="select_stop">Izberi postajo</string>
+    <string name="select_line">Izberi linijo</string>
+    <string name="delay_minutes">Zamuda (minute)</string>
+    <string name="delay_minutes_format">%d min</string>
+    <string name="description_optional">Opis (neobvezno)</string>
+    <string name="save">Shrani</string>
+    <string name="cancel">Prekliči</string>
+    <string name="edit_delay">Uredi zamudo</string>
+    <string name="add_delay">Dodaj zamudo</string>
+    <string name="delay_saved">Zamuda shranjena</string>
+    <string name="delay_deleted">Zamuda izbrisana</string>
+    <string name="did_not_arrive">Avtobus ni prišel</string>
+    <string name="please_select_stop">Prosimo, izberite postajo</string>
+    <string name="please_select_line">Prosimo, izberite linijo</string>
+    <string name="error_saving_delay">Napaka pri shranjevanju zamude</string>
+
+    <!-- Favorites Fragment -->
+    <string name="favorites">Priljubljene postaje</string>
+    <string name="no_favorites">Nimate še priljubljenih postaj</string>
+    <string name="added_to_favorites">Dodano med priljubljene</string>
+    <string name="removed_from_favorites">Odstranjeno iz priljubljenih</string>
+
+    <!-- Settings Fragment -->
+    <string name="settings">Nastavitve</string>
+    <string name="enable_notifications">Omogoči obvestila</string>
+    <string name="dark_mode">Temni način</string>
+    <string name="language">Jezik</string>
+    <string name="clear_data">Izbriši vse podatke</string>
+    <string name="clear_data_confirm">Ali ste prepričani, da želite izbrisati vse podatke?</string>
+    <string name="data_cleared">Podatki izbrisani</string>
+    <string name="appearance">Videz</string>
+    <string name="notifications_section">Obvestila</string>
+    <string name="data_section">Podatki</string>
+    <string name="language_slovenian">Slovenščina</string>
+    <string name="language_english">Angleščina</string>
+    <string name="theme_light">Svetla tema</string>
+    <string name="theme_dark">Temna tema</string>
+    <string name="theme_system">Sistemska tema</string>
+    <string name="language_change_restart">Sprememba jezika bo uporabljena ob ponovnem zagonu aplikacije</string>
+    <string name="delay_notifications">Obvestila o zamudah</string>
+    <string name="delay_notifications_desc">Prejemajte obvestila o novih zamudah avtobusov</string>
+    <string name="delay_notification_channel_name">Obvestila o zamudah</string>
+    <string name="delay_notification_channel_desc">Obvestila o zamudah avtobusov v realnem času</string>
+    <string name="new_delays_title">Nove zamude</string>
+    <string name="new_delay_notification">%1$s: Linija %2$s ima zamudo +%3$d min</string>
+    <string name="multiple_new_delays">%d novih zamud prijavljenih</string>
+
+    <!-- Item Stop -->
+    <string name="bus_stop_icon">Ikona avtobusne postaje</string>
+    <string name="favorite">Priljubljena</string>
+    <string name="lines_format">Linije: %s</string>
+    <string name="station_number_format">Postaja št. %s</string>
+
+    <!-- Station Bottom Sheet -->
+    <string name="departures">Odhodi</string>
+    <string name="no_departures">Ni prihodnjih odhodov</string>
+    <string name="view_details">Poglej podrobnosti</string>
+    <string name="direction_format">Smer: %s</string>
+    <string name="departures_today">Odhodi danes</string>
+    <string name="loading_schedule">Nalaganje voznega reda…</string>
+
+    <!-- General -->
+    <string name="yes">Da</string>
+    <string name="no">Ne</string>
+    <string name="ok">V redu</string>
+    <string name="error">Napaka</string>
+    <string name="loading">Nalaganje…</string>
+    <string name="retry">Poskusi znova</string>
+    <string name="delete">Izbriši</string>
+    <string name="edit">Uredi</string>
+    <string name="minutes_short">min</string>
+    <string name="delay">Zamuda</string>
+
+    <!-- Authentication -->
+    <string name="login">Prijava</string>
+    <string name="register">Registracija</string>
+    <string name="email">E-pošta</string>
+    <string name="password">Geslo</string>
+    <string name="confirm_password">Potrdi geslo</string>
+    <string name="username">Uporabniško ime</string>
+    <string name="login_button">Prijavi se</string>
+    <string name="register_button">Registriraj se</string>
+    <string name="no_account">Nimate računa?</string>
+    <string name="have_account">Že imate račun?</string>
+    <string name="login_success">Uspešna prijava</string>
+    <string name="register_success">Uspešna registracija</string>
+    <string name="login_error">Napaka pri prijavi</string>
+    <string name="register_error">Napaka pri registraciji</string>
+    <string name="passwords_not_match">Gesli se ne ujemata</string>
+    <string name="field_required">To polje je obvezno</string>
+    <string name="invalid_email">Neveljaven e-poštni naslov</string>
+    <string name="password_too_short">Geslo mora imeti vsaj 6 znakov</string>
+    <string name="logout">Odjava</string>
+    <string name="logout_confirm">Ali se res želite odjaviti?</string>
+    <string name="logged_out">Odjavljeni</string>
+    <string name="account_section">Račun</string>
+    <string name="logged_in_as">Prijavljen kot</string>
+    <string name="not_logged_in">Niste prijavljeni</string>
+    <string name="login_to_report">Prijavite se za prijavo zamud</string>
+</resources>

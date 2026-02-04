@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.busimobile.ui.fragments.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_mapFragment"
+            app:destination="@id/mapFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_stopsListFragment"
+            app:destination="@id/stopsListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.example.busimobile.ui.fragments.MapFragment"
+        android:label="@string/nav_map"
+        tools:layout="@layout/fragment_map">
+        <action
+            android:id="@+id/action_mapFragment_to_stopDetailFragment"
+            app:destination="@id/stopDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/stopsListFragment"
+        android:name="com.example.busimobile.ui.fragments.StopsListFragment"
+        android:label="@string/nav_stops"
+        tools:layout="@layout/fragment_stops_list">
+        <action
+            android:id="@+id/action_stopsListFragment_to_stopDetailFragment"
+            app:destination="@id/stopDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/stopDetailFragment"
+        android:name="com.example.busimobile.ui.fragments.StopDetailFragment"
+        android:label="{stopName}"
+        tools:layout="@layout/fragment_stop_detail">
+        <argument
+            android:name="stopId"
+            app:argType="long" />
+        <argument
+            android:name="stopName"
+            app:argType="string"
+            android:defaultValue="" />
+        <action
+            android:id="@+id/action_stopDetailFragment_to_addEditDelayFragment"
+            app:destination="@id/addEditDelayFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditDelayFragment"
+        android:name="com.example.busimobile.ui.fragments.AddEditDelayFragment"
+        android:label="@string/report_delay"
+        tools:layout="@layout/fragment_add_edit_delay">
+        <argument
+            android:name="delayId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+        <argument
+            android:name="stopId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.example.busimobile.ui.fragments.FavoritesFragment"
+        android:label="@string/nav_favorites"
+        tools:layout="@layout/fragment_favorites">
+        <action
+            android:id="@+id/action_favoritesFragment_to_stopDetailFragment"
+            app:destination="@id/stopDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.busimobile.ui.fragments.SettingsFragment"
+        android:label="@string/nav_settings"
+        tools:layout="@layout/fragment_settings">
+        <action
+            android:id="@+id/action_settingsFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.busimobile.ui.fragments.LoginFragment"
+        android:label="@string/login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.busimobile.ui.fragments.RegisterFragment"
+        android:label="@string/register"
+        tools:layout="@layout/fragment_register" />
+
+</navigation>

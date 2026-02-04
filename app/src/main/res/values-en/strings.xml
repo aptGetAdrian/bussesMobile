@@ -1,0 +1,162 @@
+<resources>
+    <string name="app_name">BusiMobile</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_stops">Stops</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Fragment -->
+    <string name="home_welcome">Welcome to BusiMobile</string>
+    <string name="home_subtitle">Your companion for public transport in Maribor</string>
+    <string name="home_description">Track buses in real time, find nearby stops, and plan your journey with ease.</string>
+    <string name="home_feature_map">Interactive Map</string>
+    <string name="home_feature_map_desc">Browse all bus stops in Maribor</string>
+    <string name="home_feature_schedule">Schedules</string>
+    <string name="home_feature_schedule_desc">Check real-time bus arrivals</string>
+    <string name="home_feature_delays">Delay Notifications</string>
+    <string name="home_feature_delays_desc">Report and receive delay notifications</string>
+    <string name="home_feature_favorites">Favorite Stops</string>
+    <string name="home_feature_favorites_desc">Save your most frequently used stops</string>
+    <string name="home_explore_map">Explore Map</string>
+    <string name="home_view_stops">View Stops</string>
+    <string name="recent_delays_title">Recent delays</string>
+    <string name="no_recent_delays">No recent delays</string>
+    <string name="unknown_stop">Unknown stop</string>
+    <string name="anonymous">Anonymous</string>
+    <string name="line_delays_title">Line delays</string>
+    <string name="no_line_delays">No delays on this line</string>
+    <string name="average_delay_format">Average delay: +%d min</string>
+
+    <!-- Map Fragment -->
+    <string name="map_placeholder">Map will be displayed here</string>
+    <string name="my_location">My location</string>
+    <string name="view_stations">Stops</string>
+    <string name="view_lines">Lines</string>
+    <string name="select_line_to_view">Select a line to view</string>
+    <string name="loading_route">Loading route…</string>
+    <string name="no_route_data">No route data available</string>
+    <string name="location_permission_denied">Location permission denied</string>
+    <string name="location_not_available">Location not available</string>
+    <string name="searching_nearby_stations">Searching nearby stations…</string>
+    <string name="enable_location_first">Please enable location first</string>
+    <string name="nearby_stations_title">Nearby stations</string>
+    <string name="nearby_stations_message">Would you like to show only stations near you?</string>
+    <string name="show_all_stations">Show all</string>
+    <string name="no_nearby_stations">No stations found nearby</string>
+
+    <!-- Stops List Fragment -->
+    <string name="search_stops">Search stops</string>
+    <string name="stops_empty">No stops found</string>
+
+    <!-- Stop Detail Fragment -->
+    <string name="bus_lines">Bus lines</string>
+    <string name="schedule">Schedule</string>
+    <string name="report_delay">Report delay</string>
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="remove_from_favorites">Remove from favorites</string>
+    <string name="next_arrivals">Next arrivals</string>
+
+    <!-- Add/Edit Delay Fragment -->
+    <string name="select_stop">Select stop</string>
+    <string name="select_line">Select line</string>
+    <string name="delay_minutes">Delay (minutes)</string>
+    <string name="delay_minutes_format">%d min</string>
+    <string name="description_optional">Description (optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit_delay">Edit delay</string>
+    <string name="add_delay">Add delay</string>
+    <string name="delay_saved">Delay saved</string>
+    <string name="delay_deleted">Delay deleted</string>
+    <string name="did_not_arrive">Bus did not arrive</string>
+    <string name="please_select_stop">Please select a stop</string>
+    <string name="please_select_line">Please select a line</string>
+    <string name="error_saving_delay">Error saving delay</string>
+
+    <!-- Favorites Fragment -->
+    <string name="favorites">Favorite stops</string>
+    <string name="no_favorites">You don’t have any favorite stops yet</string>
+    <string name="added_to_favorites">Added to favorites</string>
+    <string name="removed_from_favorites">Removed from favorites</string>
+
+    <!-- Settings Fragment -->
+    <string name="settings">Settings</string>
+    <string name="enable_notifications">Enable notifications</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="language">Language</string>
+    <string name="clear_data">Clear all data</string>
+    <string name="clear_data_confirm">Are you sure you want to clear all data?</string>
+    <string name="data_cleared">Data cleared</string>
+    <string name="appearance">Appearance</string>
+    <string name="notifications_section">Notifications</string>
+    <string name="data_section">Data</string>
+    <string name="language_slovenian">Slovenian</string>
+    <string name="language_english">English</string>
+    <string name="theme_light">Light theme</string>
+    <string name="theme_dark">Dark theme</string>
+    <string name="theme_system">System theme</string>
+    <string name="language_change_restart">Language change will be applied after restarting the app</string>
+    <string name="delay_notifications">Delay notifications</string>
+    <string name="delay_notifications_desc">Receive notifications about new bus delays</string>
+    <string name="delay_notification_channel_name">Delay Notifications</string>
+    <string name="delay_notification_channel_desc">Real-time bus delay notifications</string>
+    <string name="new_delays_title">New delays</string>
+    <string name="new_delay_notification">%1$s: Line %2$s delayed by +%3$d min</string>
+    <string name="multiple_new_delays">%d new delays reported</string>
+
+    <!-- Item Stop -->
+    <string name="bus_stop_icon">Bus stop icon</string>
+    <string name="favorite">Favorite</string>
+    <string name="lines_format">Lines: %s</string>
+    <string name="station_number_format">Stop no. %s</string>
+
+    <!-- Station Bottom Sheet -->
+    <string name="departures">Departures</string>
+    <string name="no_departures">No upcoming departures</string>
+    <string name="view_details">View details</string>
+    <string name="direction_format">Direction: %s</string>
+    <string name="departures_today">Departures today</string>
+    <string name="loading_schedule">Loading schedule…</string>
+
+    <!-- General -->
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="error">Error</string>
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="minutes_short">min</string>
+    <string name="delay">Delay</string>
+
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="username">Username</string>
+    <string name="login_button">Log in</string>
+    <string name="register_button">Register</string>
+    <string name="no_account">Don’t have an account?</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="login_success">Login successful</string>
+    <string name="register_success">Registration successful</string>
+    <string name="login_error">Login failed</string>
+    <string name="register_error">Registration failed</string>
+    <string name="passwords_not_match">Passwords do not match</string>
+    <string name="field_required">This field is required</string>
+    <string name="invalid_email">Invalid email address</string>
+    <string name="password_too_short">Password must be at least 6 characters long</string>
+    <string name="logout">Logout</string>
+    <string name="logout_confirm">Are you sure you want to log out?</string>
+    <string name="logged_out">Logged out</string>
+    <string name="account_section">Account</string>
+    <string name="logged_in_as">Logged in as</string>
+    <string name="not_logged_in">You are not logged in</string>
+    <string name="login_to_report">Log in to report delays</string>
+</resources>
